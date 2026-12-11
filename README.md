@@ -11,7 +11,7 @@ Documentación interactiva: http://127.0.0.1:8000/docs
 
 Por defecto usa SQLite. Para PostgreSQL, definir la variable de entorno:
 
-    DATABASE_URL=postgresql://usuario:clave@localhost:5432/incidencias
+    DATABASE_URL=postgresql+psycopg2://usuario:clave@localhost:5432/incidencias
 
 ## Endpoints
 
